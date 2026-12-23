@@ -5,7 +5,7 @@ Notable changes to `special-days`. Format loosely follows
 is [SemVer](https://semver.org/), with the caveat that pre-1.0
 (Alpha) breaking changes can land on any minor release.
 
-## [Unreleased]
+## [0.4.0] - 2026-12-22
 
 ### Breaking
 
