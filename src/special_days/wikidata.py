@@ -155,10 +155,6 @@ def parse_xsd_date(value: str) -> date:
     query filters those out, so this only handles the common modern
     case and lets anything weird raise ``ValueError``.
     """
-    # Strip a trailing Z so fromisoformat (which doesn't accept Z until
-    # Python 3.11) can handle older interpreters.
-    if value.endswith("Z"):
-        value = value[:-1] + "+00:00"
     return datetime.fromisoformat(value).date()
 
 

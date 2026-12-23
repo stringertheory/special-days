@@ -277,10 +277,8 @@ standard [SPARQL 1.1 Query Results JSON Format] shape:
 results.bindings[*].date.value  →  "2025-02-09T00:00:00Z"
 ```
 
-The `Z` suffix is rewritten to `+00:00` so
-`datetime.fromisoformat` on pre-3.11 interpreters accepts it. Within a
-year, dates are deduped and sorted ascending. Two distinct ceremony
-dates in the same calendar year both make it through (no
+Within a year, dates are deduped and sorted ascending. Two distinct
+ceremony dates in the same calendar year both make it through (no
 `setdefault` collapsing).
 
 ## Network policy

@@ -6,7 +6,7 @@ For humans: see [`CONTRIBUTING.md`](CONTRIBUTING.md) and
 about *how to operate the codebase as an agent*, not *what it does*.
 
 `special-days` is a `holidays`-compatible lookup of special-event
-dates (Super Bowl and Academy Awards so far). Python 3.10+.
+dates (Super Bowl and Academy Awards so far). Python 3.11+.
 
 ## Repository conventions
 

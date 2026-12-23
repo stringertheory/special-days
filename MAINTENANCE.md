@@ -38,7 +38,7 @@ should look at on what cadence.
   if it ever goes quiet.
 * The `py.typed` claim, if mypy breaks. CI's `type-check` job
   surfaces this on every PR.
-* Python EOL: 3.10 EOL is October 2026. Drop it from the CI matrix
+* Python EOL: 3.11 EOL is October 2027. Drop it from the CI matrix
   and `requires-python` when it goes. Dependabot doesn't do this.
 * License year. `LICENSE` is updated on a "whenever you remember"
   basis; not load-bearing.
