@@ -13,7 +13,7 @@ make test                 # unit tests (mocked, fast — ~50ms)
 
 ## Workflow
 
-* **Lint and format** are enforced via pre-commit (`ruff` and
+* **Lint and format** are enforced via pre-commit (`ruff-check` and
   `ruff-format`). `make lint` runs them across the repo.
 * **Type-check** with `mypy src/special_days`. The package ships
   `py.typed`, so type changes must keep mypy green. The CI

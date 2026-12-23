@@ -12,7 +12,7 @@ should look at on what cadence.
 | Weekly     | `live-tests.yml` runs `make test-live` against the real Wikidata endpoint. Catches query drift before users do. |
 | Per PR     | `ci.yml` runs the unit tests on every supported Python on Linux + macOS/Windows on the oldest supported Python, plus lint and `type-check`. |
 | Per tag    | `release.yml` builds + publishes to PyPI via OIDC Trusted Publishing. |
-| As needed  | Dependabot opens PRs for GitHub Actions and `pip` dependency updates. |
+| As needed  | Dependabot opens PRs for GitHub Actions, `pip` dependency, and pre-commit hook updates. |
 
 ## What a human still does
 

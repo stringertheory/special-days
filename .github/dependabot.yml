@@ -17,3 +17,13 @@ updates:
       - dependencies
       - python
     open-pull-requests-limit: 5
+
+  # Hook pins in .pre-commit-config.yaml. Monthly because ruff tags a
+  # release most weeks and a formatter pin doesn't need to track them.
+  - package-ecosystem: pre-commit
+    directory: "/"
+    schedule:
+      interval: monthly
+    labels:
+      - dependencies
+    open-pull-requests-limit: 5

@@ -15,6 +15,7 @@ is [SemVer](https://semver.org/), with the caveat that pre-1.0
 ### Tooling and docs
 
 - Python 3.15 is a declared, tested version.
+- Dependabot also updates the pre-commit hook pins, monthly.
 
 ## [0.3.3] - 2026-11-15
 
